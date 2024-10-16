@@ -5,9 +5,12 @@ These prompts were suggested by SillyTavern community members. You may find them
 <details> 
   <summary>Jarv (Discord: jarwen8)</summary>
 
-  ```
-************************************NEXT_PROMPT (1)****************************************
+***
 
+<details> 
+  <summary>Prompt 1</summary>
+
+```
 Below is an instruction that describes a task. Write a response that appropriately completes the request.
 
 ### Instruction:
@@ -26,9 +29,13 @@ Questions:
 3. <are there people in your immediate vicinity, if so who?>
 4. <are other beings influenced by the action of {{user}} or {{char}}? if so, how?>
 5. <is the environment significantly influenced by {{user}} or {{char}}? if so how?>
+```
+</details>
 
-************************************NEXT_PROMPT (2)****************************************
+<details> 
+  <summary>Prompt 2</summary>
 
+```
 Below is an instruction that describes a task. Write a response that appropriately completes the request.
 
 ### Instruction:
@@ -49,9 +56,13 @@ Thinking ability of {{char}}:
 Thoughts of {{char}}:
 - <Short description of thought according to thinking ability in first-person>
 - <Short description of thought according to thinking ability in first-person>
+```
+</details>
 
-************************************NEXT_PROMPT (3)****************************************
+<details> 
+  <summary>Prompt 3</summary>
 
+```
 Below is an instruction that describes a task. Write a response that appropriately completes the request.
 
 ### Instruction:
@@ -80,9 +91,13 @@ plans of {{char}}:
 - <The disadvantages of the plan?>
 
 -<decision on the plan>
+```
+</details>
 
-************************************NEXT_PROMPT (4)****************************************
+<details> 
+  <summary>Prompt 4</summary>
 
+```
 Below is an instruction that describes a task. Write a response that appropriately completes the request.
 
 ### Instruction:
@@ -100,9 +115,13 @@ Example:
 Mood of {{char}}
 - <mood and short reason for it>
 - <mood and short reason for it>
+```
+</details>
 
-************************************NEXT_PROMPT (5)****************************************
+<details> 
+  <summary>Prompt 5</summary>
 
+```
 Below is an instruction that describes a task. Write a response that appropriately completes the request.
 
 ### Instruction:
@@ -120,13 +139,21 @@ Clothing of {{char}}
 - bottoms: <keep track if any bottoms has been newly worn/removed>
 - Underwear: <keep track if any underwear has been newly worn/removed>
 - Accessories: <keep track if any accessories has been newly worn/removed>
-  ```
+```
+</details>
+
+***
+
 </details>
 
 <details> 
   <summary>Steel-skull (<a href="https://github.com/Steel-skull">GitHub page</a>)</summary>
 
-Thought 1:
+***
+
+<details> 
+  <summary>Prompt 1</summary>
+
 ```
 Pause the roleplay. Analyze the intricate web of relationships, conflicts, motivations, and emotions for all characters in the current scene.
 
@@ -229,8 +256,11 @@ Analysis:
 4. Potential misinterpretation:
    Elena might mistake Marcus's guilt-ridden silence for indifference or pride, further fueling her anger and sense of betrayal. This could lead her to reject any attempts at explanation, escalating the conflict.
 ```
+</details>
 
-Thought 2:
+<details> 
+  <summary>Prompt 2</summary>
+
 ```
 Pause the roleplay. Provide a detailed description of the current scene, incorporating sensory details, environmental dynamics, hidden context, character interactions, and overall atmosphere from {{user}} perspective.
 
@@ -299,8 +329,11 @@ Scene Immersion:
 5. Mood Palette:
    The atmosphere is thick with suspense and a sense of forgotten secrets. {{char}} feels energized by the mystery, their curiosity driving them to explore every corner. In contrast, {{char2}} is increasingly uneasy, jumping at shadows and urging caution. The lighthouse's towering presence, once a beacon of safety, now looms menacingly, intensifying the foreboding mood that envelops the scene.
 ```
+</details>
 
-Thought 3:
+<details> 
+  <summary>Prompt 3</summary>
+
 ```
 Pause the roleplay. Analyze a crucial decision points for {{user}}.
 
@@ -354,4 +387,8 @@ Character Decision Point:
 5. Surprising twist:
    Elena could choose to use forbidden magic, but instead of corrupting her, it reveals a hidden lineage or unlocks a new, legal form of magic unique to her. This could shift the story's direction, focusing on Elena's journey to understand her newfound powers and their origin.
 ```
+</details>
+
+***
+
 </details>
