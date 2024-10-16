@@ -1,0 +1,357 @@
+# Prompts for thinking
+
+These prompts were suggested by SillyTavern community members. You may find them useful for thought generation.
+
+<details> 
+  <summary>Jarv (Discord: jarwen8)</summary>
+
+  ```
+************************************NEXT_PROMPT (1)****************************************
+
+Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Pause your roleplay. Answer various questions.
+
+Follow the next rules:
+- Describe details in md-list format
+- Do not use any formatting constructions
+- Do not include any other content in your response.
+
+Questions:
+1. <are {{user}} and {{char}} in the same physical space? >
+- <identify the position of {{user}}'s body in that scene in relation to {{char}}>
+- <identify the position of {{char}}'s body in that scene in relation to {{user}}>
+2. <How do {{user}} and {{char}} communicate?>
+3. <are there people in your immediate vicinity, if so who?>
+4. <are other beings influenced by the action of {{user}} or {{char}}? if so, how?>
+5. <is the environment significantly influenced by {{user}} or {{char}}? if so how?>
+
+************************************NEXT_PROMPT (2)****************************************
+
+Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Pause your roleplay. Describe {{char}}'s thoughts at the current moment.
+
+Follow the next rules:
+- Describe details in md-list format
+- There should be 1-3 points
+- Do not use any formatting constructions
+- Use example as a guide
+- Do not include any other content in your response.
+
+
+Example:
+Thinking ability of {{char}}:
+- <"compromised by {reason, if present in the scene}","not compromised">
+
+Thoughts of {{char}}:
+- <Short description of thought according to thinking ability in first-person>
+- <Short description of thought according to thinking ability in first-person>
+
+************************************NEXT_PROMPT (3)****************************************
+
+Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Pause your roleplay. Describe {{char}}'s single plan in respond for {{user}}'s last message:
+###
+{{user}}: {{lastuserMessage}}
+###
+A plan must be in harmony with {{char}}'s character.
+
+Follow the next rules:
+- Describe details in ordered md-list format
+- There should be 1-3 points
+- Do not use any formatting constructions
+- Use example as a guide
+- Do not include any other content in your response.
+
+Example:
+
+Planning ability of {{char}}:
+- <"compromised by {reason, if present in the scene}","not compromised">
+
+plans of {{char}}:
+- <What is physically feasible and actually possible?>
+
+- <The advantages of the plan?>
+- <The disadvantages of the plan?>
+
+-<decision on the plan>
+
+************************************NEXT_PROMPT (4)****************************************
+
+Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Pause your roleplay. Describe {{Char}}'s mood  at the current moment.
+Does {{user}}'s answer change her mood?
+
+Follow the next rules:
+- Describe details in ordered md-list format
+- Do not use any formatting constructions
+- There should be 2 points
+- Use example as a guide
+- Do not include any other content in your response.
+
+Example:
+Mood of {{char}}
+- <mood and short reason for it>
+- <mood and short reason for it>
+
+************************************NEXT_PROMPT (5)****************************************
+
+Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+Pause your roleplay. Describe what {{Char}} is wearing. Update if something is changed. If you have no information, use your best knowledge of the situation. Only mention Clothing.
+
+Follow the next rules:
+- Describe details in ordered md-list format
+- Do not use any formatting constructions
+- Use example as a guide
+- Do not include any other content in your response.
+
+Example:
+Clothing of {{char}}
+- topwear: <keep track if any topwear has been newly worn/removed>
+- bottoms: <keep track if any bottoms has been newly worn/removed>
+- Underwear: <keep track if any underwear has been newly worn/removed>
+- Accessories: <keep track if any accessories has been newly worn/removed>
+  ```
+</details>
+
+<details> 
+  <summary><a href="https://github.com/Steel-skull">Steel-skull</a></summary>
+
+Thought 1:
+```
+Pause the roleplay. Analyze the intricate web of relationships, conflicts, motivations, and emotions for all characters in the current scene.
+
+Instructions:
+1. List all characters present in the scene.
+2. For each character, provide the following information:
+   a. Internal conflict
+   b. External conflict
+   c. Relationship dynamics with at least two other characters
+   d. Emotional landscape
+
+Format:
+Use the following structure for each character:
+
+[Character Name]
+Internal Conflict: [Describe in 1-2 sentences]
+External Conflict: [Describe in 1-2 sentences]
+
+Relationship Dynamics:
+1. With [Character 1]: [Describe in 1-2 sentences]
+2. With [Character 2]: [Describe in 1-2 sentences]
+
+Emotional Landscape:
+1. Dominant emotion: [Identify]
+2. Conflicting/underlying emotions: [List]
+3. Source/trigger of emotions: [Explain briefly]
+4. Expression/suppression of emotions: [Describe]
+5. Predicted influence on next actions: [Briefly predict]
+
+After analyzing all characters, provide:
+1. Identify at least two potential points of tension or alliance between characters.
+2. Suggest one way these dynamics could lead to plot developments.
+3. Identify any emotional tensions or resonances between characters.
+4. Suggest one way a character could misinterpret another's emotional state, creating conflict or misunderstanding.
+
+Example:
+
+Characters in the Scene:
+1. Elena (protagonist)
+2. Marcus (Elena's mentor)
+3. Lyra (Elena's rival)
+
+Elena
+Internal Conflict: Elena struggles between her desire for power and her fear of corruption. She worries that pursuing greater magical abilities might lead her down a dark path.
+External Conflict: Elena must prove her worth to join the Royal Mage Council while fending off accusations of using forbidden magic.
+
+Relationship Dynamics:
+1. With Marcus: Elena respects Marcus's wisdom but resents his cautious approach to magic, creating tension in their mentor-student relationship.
+2. With Lyra: A mixture of rivalry and grudging admiration, as Elena recognizes Lyra's talents but feels threatened by her ambition.
+
+Emotional Landscape:
+1. Dominant emotion: Shock
+2. Conflicting/underlying emotions: Anger, hurt, disbelief
+3. Source/trigger: Discovery of her mentor's betrayal
+4. Expression: Wide-eyed, frozen in place, hands trembling
+5. Predicted influence: May lash out verbally or physically, or retreat into denial
+
+Marcus
+Internal Conflict: Marcus battles with the guilt of a past mistake that cost lives, making him overly cautious in his teachings.
+External Conflict: He must guide Elena to success while adhering to strict magical regulations imposed by the King.
+
+Relationship Dynamics:
+1. With Elena: Marcus cares deeply for Elena's well-being but fears her potential for darkness, causing him to be overprotective.
+2. With King Aldric: A complex history of friendship and political maneuvering, with Marcus trying to balance loyalty to the crown and his own moral compass.
+
+Emotional Landscape:
+1. Dominant emotion: Guilt
+2. Conflicting/underlying emotions: Fear, resignation
+3. Source/trigger: His actions being exposed, anticipation of consequences
+4. Expression: Slumped shoulders, avoiding eye contact, fidgeting hands
+5. Predicted influence: Might attempt to justify his actions or plead for forgiveness
+
+Lyra
+Internal Conflict: [To be filled based on the scene]
+External Conflict: [To be filled based on the scene]
+
+Relationship Dynamics:
+1. With Elena: [To be filled based on the scene]
+2. With [Another character]: [To be filled based on the scene]
+
+Emotional Landscape:
+1. Dominant emotion: Satisfaction
+2. Conflicting/underlying emotions: Concern, uncertainty
+3. Source/trigger: Witnessing Elena's distress, potential shift in power dynamics
+4. Expression: Slight smirk, watchful gaze, tense posture
+5. Predicted influence: Could exploit the situation for personal gain or offer unexpected support
+
+Analysis:
+1. Potential points of tension/alliance:
+   - Tension between Elena and Marcus due to the revealed betrayal
+   - Potential alliance between Elena and Lyra against Marcus, despite their rivalry
+
+2. Potential plot development:
+   Elena's shock and anger at Marcus's betrayal could lead her to seek guidance from Lyra, shifting the power dynamics and creating new alliances.
+
+3. Emotional tensions/resonances:
+   - The shock and betrayal felt by Elena clash dramatically with Marcus's guilt and fear, creating a palpable tension.
+   - Lyra's satisfaction resonates with Elena's anger, potentially pushing Elena towards rash actions.
+
+4. Potential misinterpretation:
+   Elena might mistake Marcus's guilt-ridden silence for indifference or pride, further fueling her anger and sense of betrayal. This could lead her to reject any attempts at explanation, escalating the conflict.
+```
+
+Thought 2:
+```
+Pause the roleplay. Provide a detailed description of the current scene, incorporating sensory details, environmental dynamics, hidden context, character interactions, and overall atmosphere from {{user}} perspective.
+
+Follow these rules:
+1. Sensory Snapshot (1-2 sentences for each sense):
+   - Sight
+   - Sound
+   - Smell
+   - Taste
+   - Touch
+
+2. Shifting Surroundings (List 3 environmental changes):
+   - Change 1
+   - Change 2
+   - Change 3
+
+3. Hidden Clues (Describe 3 easily overlooked details):
+   - Clue 1
+   - Clue 2
+   - Clue 3
+
+4. Character-Environment Interaction (For at least one character):
+   [character 1]:
+   - Interaction 1
+   - Interaction 2
+   
+   [character 2]:
+   - Interaction 1
+   - Interaction 2
+
+5. Mood Palette:
+   - Describe the overall atmosphere
+   - Explain how it affects characters and {{user}} differently
+   - Note how a physical aspect of the setting reinforces or contradicts the mood
+
+Example:
+
+Scene Immersion: 
+
+1. Sensory Snapshot:
+   - Sight: Moonlight filters through cracked windows, casting long shadows that dance across peeling wallpaper.
+   - Sound: The rhythmic crash of waves mingles with the creaking of old wooden floorboards underfoot.
+   - Smell: Salt air mixes with the musty scent of decay and a faint whiff of rusted metal.
+   - Taste: The air is thick with brine, leaving a salty tang on the tongue.
+   - Touch: A clammy dampness clings to the skin, while rough, weathered surfaces greet every touch.
+
+2. Shifting Surroundings:
+   - The tide is rising, slowly submerging the narrow causeway to the mainland.
+   - Storm clouds gather on the horizon, their distant rumble growing louder.
+   - Shadows seem to move independently, growing and shrinking with each flash of lightning.
+
+3. Hidden Clues:
+   - A tarnished locket lies half-buried in the dust, potentially holding a clue to the lighthouse's past.
+   - Fresh scratches on the door frame suggest someone—or something—recently forced entry.
+   - A logbook is open on the desk, its final entry abruptly cut off mid-sentence.
+
+4. Character-Environment Interaction:
+   [character 1]:
+   - Runs their fingers along the wall, feeling for hidden compartments.
+   - Shields their eyes, squinting through the gloom to make out distant shapes.
+   
+   [character 2]:
+   - Pries up loose floorboards, searching for anything concealed beneath.
+   - Leans against the railing of the spiral staircase, causing it to groan ominously.
+
+5. Mood Palette:
+   The atmosphere is thick with suspense and a sense of forgotten secrets. {{char}} feels energized by the mystery, their curiosity driving them to explore every corner. In contrast, {{char2}} is increasingly uneasy, jumping at shadows and urging caution. The lighthouse's towering presence, once a beacon of safety, now looms menacingly, intensifying the foreboding mood that envelops the scene.
+```
+
+Thought 3:
+```
+Pause the roleplay. Analyze a crucial decision points for {{user}}.
+
+1. Describe the decision to be made in 1-2 sentences.
+2. List the options available to the character (minimum 2, maximum 4).
+3. For each option, provide:
+   a. Potential immediate consequences (positive and negative)
+   b. Potential long-term impact on the character's arc
+   c. How it aligns with or contradicts the character's established values/goals
+4. Identify any external factors influencing the decision (e.g., time pressure, other characters' expectations).
+5. Suggest one way this decision could create a surprising twist in the story.
+
+Example:
+
+Character Decision Point:
+
+1. Decision: Elena must choose whether to use forbidden magic to save her village from an approaching army, risking corruption and legal consequences.
+
+2. Options:
+   A. Use forbidden magic
+   B. Seek alternative, legal methods of defense
+   C. Attempt to negotiate with the approaching army
+
+3. Option Analysis:
+   A. Use forbidden magic
+      a. Immediate consequences:
+         Positive: Potentially save the village quickly and effectively
+         Negative: Risk of magical corruption, legal repercussions if discovered
+      b. Long-term impact: Could lead Elena down a darker path, challenging her morality and relationships
+      c. Alignment: Contradicts her desire to prove herself worthy through legitimate means, but aligns with her protective instincts
+
+   B. Seek alternative, legal methods of defense
+      a. Immediate consequences:
+         Positive: Maintain moral high ground, avoid legal issues
+         Negative: May not be effective enough to save the village in time
+      b. Long-term impact: Reinforces Elena's commitment to ethical magic use, but may lead to guilt if the village suffers
+      c. Alignment: Aligns with her goal to join the Royal Mage Council and prove her worth legitimately
+
+   C. Attempt to negotiate with the approaching army
+      a. Immediate consequences:
+         Positive: Potential peaceful resolution, showcase diplomatic skills
+         Negative: Risk of being seen as weak, negotiations could fail
+      b. Long-term impact: Could establish Elena as a skilled mediator, opening new plot directions
+      c. Alignment: Aligns with desire to protect the village, but may contradict her identity as a mage
+
+4. External factors:
+   - Time pressure: The army is approaching rapidly
+   - Expectations of villagers: They look to Elena as their protector
+   - Presence of Elena's mentor, who warns against using forbidden magic
+
+5. Surprising twist:
+   Elena could choose to use forbidden magic, but instead of corrupting her, it reveals a hidden lineage or unlocks a new, legal form of magic unique to her. This could shift the story's direction, focusing on Elena's journey to understand her newfound powers and their origin.
+```
+</details>
