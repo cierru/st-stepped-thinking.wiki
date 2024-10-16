@@ -124,7 +124,7 @@ Clothing of {{char}}
 </details>
 
 <details> 
-  <summary><a href="https://github.com/Steel-skull">Steel-skull</a></summary>
+  <summary>Steel-skull (<a href="https://github.com/Steel-skull">GitHub page</a>)</summary>
 
 Thought 1:
 ```
