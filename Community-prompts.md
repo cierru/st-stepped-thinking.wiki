@@ -147,7 +147,7 @@ Clothing of {{char}}
 </details>
 
 <details> 
-  <summary>Steel-skull (<a href="https://github.com/Steel-skull">GitHub page</a>)</summary>
+  <summary>Steel-skull (<a href="https://github.com/Steel-skull">GitHub page</a>) - large prompts</summary>
 
 ***
 
@@ -390,5 +390,57 @@ Character Decision Point:
 </details>
 
 ***
+
+</details>
+
+<details> 
+  <summary>Steel-skull (<a href="https://github.com/Steel-skull">GitHub page</a>) - short prompt</summary>
+
+```
+# Scene Analysis Prompt
+Pause roleplay to analyze the current scene through these lenses:
+
+## 1. Sensory & Environmental Details
+- List key sensory details (sight, sound, smell, touch, taste)
+- Note 2-3 dynamic environmental changes
+- Identify subtle background details or clues
+- Describe how characters interact with environment
+
+## 2. Character Analysis
+For each major character present:
+- Internal & External Conflicts
+- Key Relationships (minimum 2 connections)
+- Emotional State:
+  * Dominant emotion
+  * Underlying feelings
+  * Triggers/sources
+  * Expression
+  * Likely next actions
+
+## 3. Decision Points
+When {{user}} faces a crucial choice:
+- State the decision clearly
+- List 2-4 options with:
+  * Immediate consequences
+  * Long-term impact
+  * Alignment with character values
+- Note external pressures/influences
+- Potential plot implications
+
+## 4. Dynamics & Tensions
+- Identify alliance/conflict possibilities
+- Note emotional resonance between characters
+- Highlight potential misunderstandings
+- Suggest possible plot developments
+
+## Analysis Style:
+- Focus on {{user}}'s perspective
+- Balance immediate scene details with broader implications
+- Consider both obvious and subtle elements
+- Note how environment affects mood and choices
+- Identify elements that could drive story forward
+
+Use this framework to maintain consistent depth in scene exploration and character development while keeping the roleplay dynamic and responsive to user choices.
+```
 
 </details>
