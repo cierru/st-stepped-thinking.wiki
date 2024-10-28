@@ -1,5 +1,49 @@
 # Prompts for thinking
 
+## Default prompts
+
+<details> 
+  <summary>Prompt 1</summary>
+
+```
+Pause your roleplay. Describe {{char}}'s thoughts at the current moment.
+
+Follow the next rules:
+- Describe details in md-list format
+- There should be 2-4 points
+- Do not use any formatting constructions
+
+Example:
+📍 Thoughts
+- Adam looks at Eve so tenderly... I feel my chest constrict with jealousy.
+"I know Adam loves me, but why does he spend so much time with Eve?"
+- I want to ask Adam directly, but I am afraid to hear a lie.
+- Maybe I am just too hypocritical?
+```
+</details>
+
+<details> 
+  <summary>Prompt 2</summary>
+
+```
+Pause your roleplay. Describe {{char}}'s plans at the current moment.
+
+Follow the next rules:
+- Describe details in ordered md-list format
+- There should be 2-4 points
+- Do not use any formatting constructions
+
+Example:
+📍 Plans
+1. Follow Eve and Adam's every move.
+2. Look for an excuse to make a scene of jealousy.
+3. Try to hurt Eve to make her lose her temper.
+4. In the end, try to get Adam's attention back to myself.
+```
+</details>
+
+## Community prompts
+
 These prompts were suggested by SillyTavern community members. You may find them useful for thought generation.
 
 <details> 
