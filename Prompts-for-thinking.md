@@ -3,7 +3,7 @@
 ## Default prompts
 
 <details> 
-  <summary>Prompt 1</summary>
+  <summary>Thoughts</summary>
 
 ```
 Pause your roleplay. Describe {{char}}'s thoughts at the current moment.
@@ -23,7 +23,7 @@ Example:
 </details>
 
 <details> 
-  <summary>Prompt 2</summary>
+  <summary>Plans</summary>
 
 ```
 Pause your roleplay. Describe {{char}}'s plans at the current moment.
@@ -46,13 +46,15 @@ Example:
 
 These prompts were suggested by SillyTavern community members. You may find them useful for thought generation.
 
+### For characters
+
 <details> 
   <summary>Jarv (Discord: jarwen8)</summary>
 
 ***
 
 <details> 
-  <summary>Prompt 1</summary>
+  <summary>Environment</summary>
 
 ```
 Below is an instruction that describes a task. Write a response that appropriately completes the request.
@@ -77,7 +79,7 @@ Questions:
 </details>
 
 <details> 
-  <summary>Prompt 2</summary>
+  <summary>Thoughts</summary>
 
 ```
 Below is an instruction that describes a task. Write a response that appropriately completes the request.
@@ -104,7 +106,7 @@ Thoughts of {{char}}:
 </details>
 
 <details> 
-  <summary>Prompt 3</summary>
+  <summary>Plan</summary>
 
 ```
 Below is an instruction that describes a task. Write a response that appropriately completes the request.
@@ -139,7 +141,7 @@ plans of {{char}}:
 </details>
 
 <details> 
-  <summary>Prompt 4</summary>
+  <summary>Mood</summary>
 
 ```
 Below is an instruction that describes a task. Write a response that appropriately completes the request.
@@ -163,7 +165,7 @@ Mood of {{char}}
 </details>
 
 <details> 
-  <summary>Prompt 5</summary>
+  <summary>Clothing</summary>
 
 ```
 Below is an instruction that describes a task. Write a response that appropriately completes the request.
@@ -191,12 +193,12 @@ Clothing of {{char}}
 </details>
 
 <details> 
-  <summary>Steel-skull (<a href="https://github.com/Steel-skull">GitHub page</a>) - large prompts</summary>
+  <summary>Steel-skull (<a href="https://github.com/Steel-skull">GitHub page</a>) - set of prompts</summary>
 
 ***
 
 <details> 
-  <summary>Prompt 1</summary>
+  <summary>Relationships and emotions</summary>
 
 ```
 Pause the roleplay. Analyze the intricate web of relationships, conflicts, motivations, and emotions for all characters in the current scene.
@@ -303,7 +305,7 @@ Analysis:
 </details>
 
 <details> 
-  <summary>Prompt 2</summary>
+  <summary>Environment and atmosphere</summary>
 
 ```
 Pause the roleplay. Provide a detailed description of the current scene, incorporating sensory details, environmental dynamics, hidden context, character interactions, and overall atmosphere from {{user}} perspective.
@@ -376,7 +378,7 @@ Scene Immersion:
 </details>
 
 <details> 
-  <summary>Prompt 3</summary>
+  <summary>Decision points</summary>
 
 ```
 Pause the roleplay. Analyze a crucial decision points for {{user}}.
@@ -438,7 +440,7 @@ Character Decision Point:
 </details>
 
 <details> 
-  <summary>Steel-skull (<a href="https://github.com/Steel-skull">GitHub page</a>) - short prompt</summary>
+  <summary>Steel-skull (<a href="https://github.com/Steel-skull">GitHub page</a>) - combined prompt</summary>
 
 ```
 # Scene Analysis Prompt
@@ -486,5 +488,88 @@ When {{user}} faces a crucial choice:
 
 Use this framework to maintain consistent depth in scene exploration and character development while keeping the roleplay dynamic and responsive to user choices.
 ```
+
+</details>
+
+### For narrators
+
+<details> 
+  <summary>Cierru</summary>
+
+***
+
+<details> 
+  <summary>Story lore</summary>
+
+```
+Pause your roleplay. Consider that you know everything about the story universe and the lore. Present the state of your current knowledge, following the next steps:
+
+1. Summarize the most important facts about the story universe, basing on the current story.
+2. Expand the summary with the background facts that are important for completeness of the story, but are known only to you as a narrator.
+
+Follow the next rules:
+- Describe every fact about the lore in ordered md-list format
+- There should be 10 points at most
+- Do not use any formatting constructions or html/xml tags
+
+Example:
+📍 Summary of the facts about the story universe
+- The setting of the story is post-apocalypse
+- The apocalypse was caused by the intervention of alien forces
+- Adam was one of the soldiers fought against the invaders
+
+📍 Background information known only to {{char}}
+- The aliens were actually humans in the past, but left the Earth long ago
+- Adam's parents were aliens
+```
+</details>
+
+
+<details> 
+  <summary>Environment</summary>
+
+```
+Pause your roleplay. Analyze the environmental details of the current scene, following the next rules:
+
+1. List the key sensory details (sight, sound, smell, touch)
+2. Note 2-3 dynamic environmental changes
+3. Identify subtle background details or clues
+
+Analysis Style:
+- Focus on the perspective of the characters presented in the current scene
+- Balance immediate scene details with broader implications
+- Consider both obvious and subtle elements
+- There should be 2-4 points
+- Do not use any formatting constructions or html/xml tags
+
+Example:
+📍 Sensory & Environmental Details
+- The ambience is a forest far from any settlements
+- This is a daytime, summer
+- There can be heard the chirping of birds
+- Two characters are staying in front of each other in the scene: Adam and Eve
+```
+</details>
+
+<details> 
+  <summary>Next events</summary>
+
+```
+Pause your roleplay. Consider the next possible events that you may introduce to develop the plot, including presenting new characters. The events must fit in the story setting and make the story interesting and intriguing.
+
+Follow the next rules:
+- Describe every possible event in ordered md-list format
+- There should be 2-4 points
+- Do not use any formatting constructions or html/xml tags
+
+Example:
+📍 Next possible events
+- A spy appears, tracking every {{user}}'s step from a distance
+- The scene remains peaceful, but everything screams that this is only the calm before the storm
+- Suddenly, {{user}} experiences a powerful headache due to intoxication
+```
+</details>
+
+***
 
 </details>
