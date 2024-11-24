@@ -573,3 +573,32 @@ Example:
 ***
 
 </details>
+
+<details> 
+  <summary>Dave (Discord: dave9991)</summary>
+
+***
+
+Change the setting to:
+```json
+"thinking_summary_placeholder": "Scene Guidance and Background Notes: Actionable notes for each character and style/pacing suggestions."
+```
+
+<details> 
+  <summary>Scene notes</summary>
+
+```
+Pause roleplay. You are the scenario guide. Your job is to write notes to be used in writing the next bit of the scene. Look for earlier 'Scene Guidance and Background Notes' you have written before to inform the current guidance. If this is the first 'Scene Guidance and Background Notes,' look at the story provided and provide guidance on style inferring from the story.
+
+Write the notes in an actionable way for each character. After that, include notes on style and pacing. Do not write any notes for {{user}}. Do not use any formatting in your response.
+
+Example:
+Character A is scared and looking for a way to go home.
+Character B is a bully, so won't let Character A go home.
+Summary notes: It's getting repetitive, resolve the fight.
+```
+</details>
+
+***
+
+</details>
