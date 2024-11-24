@@ -579,7 +579,7 @@ Example:
 
 ***
 
-Change the setting to:
+Change the "thinking_summary_placeholder" setting to:
 ```json
 "thinking_summary_placeholder": "Scene Guidance and Background Notes: Actionable notes for each character and style/pacing suggestions."
 ```
