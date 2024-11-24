@@ -2,6 +2,8 @@
 
 Have you ever wanted thoughts to appear as part of a message instead of a separate one? If so, this article is for you!
 
+![image](https://github.com/user-attachments/assets/c0aa64d2-5a37-41f3-9a88-3dd459029958)
+
 There is a script for Tampermonkey (which also works with Violentmonkey) that implements this feature. It was tested on Firefox, but it should work on Chrome as well.
 
 ## How to install
