@@ -1,4 +1,4 @@
-# Embedding blocks with thoughts in messages
+# Description
 
 Have you ever wanted thoughts to appear as part of a message instead of a separate one? If so, this article is for you!
 
@@ -6,7 +6,7 @@ Have you ever wanted thoughts to appear as part of a message instead of a separa
 
 There is a script for Tampermonkey (which also works with Violentmonkey) that implements this feature. It was tested on Firefox, but it should work on Chrome as well.
 
-## How to install
+# How to install
 
 1. Download the Tampermonkey (or Violentmonkey) extension for your browser. For example, [use this link](https://addons.mozilla.org/ru/firefox/addon/violentmonkey/).
 2. Open the extension menu and press the "+" button to create a new script.
@@ -14,7 +14,7 @@ There is a script for Tampermonkey (which also works with Violentmonkey) that im
 4. Save the script.
 5. Ensure the script is active on your SillyTavern page. Reload the page for the script to take effect.
 
-## Script
+# Script
 
 <details>
   <summary>Script</summary>
@@ -216,7 +216,7 @@ There is a script for Tampermonkey (which also works with Violentmonkey) that im
 
 </details>
 
-## Troubleshooting
+# Troubleshooting
 
 If the script does not load, try modifying the 7th line of the script (e.g., by removing the trailing slash):
 ```javascript
