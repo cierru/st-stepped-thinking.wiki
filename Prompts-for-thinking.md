@@ -1,6 +1,4 @@
-# Prompts for thinking
-
-## Default prompts
+# Default prompts
 
 <details> 
   <summary>Thoughts</summary>
@@ -42,11 +40,11 @@ Example:
 ```
 </details>
 
-## Community prompts
+# Community prompts
 
 These prompts were suggested by SillyTavern community members. You may find them useful for thought generation.
 
-### For characters
+## For characters
 
 <details> 
   <summary>Jarv (Discord: jarwen8)</summary>
@@ -491,7 +489,7 @@ Use this framework to maintain consistent depth in scene exploration and charact
 
 </details>
 
-### For narrators
+## For narrators
 
 <details> 
   <summary>Cierru</summary>
