@@ -222,3 +222,7 @@ If the script does not load, try modifying the 7th line of the script (e.g., by 
 ```javascript
 // @match        http://127.0.0.1:8000/
 ```
+
+# Future
+
+A similar UI is planned to become the default in future versions of the extension.
