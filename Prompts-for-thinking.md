@@ -489,6 +489,38 @@ Use this framework to maintain consistent depth in scene exploration and charact
 
 </details>
 
+<details>
+  <summary>Nicholas (Discord: nicholasn) - thoughts</summary>
+
+```
+Pause your roleplay. 
+Consider  the previous post, and list 4 thoughts that {{Char}} has about it. Remember to stay in character, these thoughts must feel genuine to {{Char}}'s personality and motives.
+List these thoughts in bullet-point format.
+
+1.
+2.
+3.
+4.
+
+Then, list 4 complex thoughts that build, extrapolate, combine, and explore the previous 4 thoughts.
+
+1.
+2.
+3.
+4.
+
+Finally, plan out the main points of {{Char}}'s response. There should be 2-6 points that {{Char}} wants to go over in their reply. These points need to flow into one another in a well organized way.
+
+point #1
+point #2
+point #3
+point #4
+point #5
+point #6
+```
+
+</details>
+
 ## For narrators
 
 <details> 
@@ -577,9 +609,12 @@ Example:
 
 ***
 
-Change the "thinking_summary_placeholder" setting to:
-```json
-"thinking_summary_placeholder": "Scene Guidance and Background Notes: Actionable notes for each character and style/pacing suggestions."
+Replace the `Thinking ({{char}}) 💭` string with `Scene Guidance and Background Notes: Actionable notes for each character and style/pacing suggestions.` in the "Template for a thoughts message" setting like this:
+
+```html
+<details type="executing" {{thoughts_spoiler_open_state}}><summary>Scene Guidance and Background Notes: Actionable notes for each character and style/pacing suggestions.</summary>
+{{thoughts_placeholder}}
+</details>
 ```
 
 <details> 
