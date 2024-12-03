@@ -524,6 +524,11 @@ point #6
 <details>
   <summary>Nitral 🌿 (Discord: nitral_) - thoughts and plans combined</summary>
 
+***
+
+<details>
+  <summary>With auxiliary tags</summary>
+
 ```
 STOP, provide a concise summary of {{char}}'s internal thoughts and plans. Do not respond after the closing tag </ITP>. Without deviations of any kind, format the response exactly as shown below:
 
@@ -540,6 +545,28 @@ STOP, provide a concise summary of {{char}}'s internal thoughts and plans. Do no
 
 </ITP>
 ```
+
+</details>
+
+<details>
+  <summary>Without tags</summary>
+
+```
+STOP, provide a concise summary of {{char}}'s internal thoughts and plans. Without deviations of any kind, format the response exactly as shown below:
+
+**Thoughts:**  
+- Summarize {{char}}'s immediate emotions, concerns, or key observations in concise, single-sentence bullet points.  
+
+**Current Plan:**  
+- Clearly state {{char}}'s immediate course of action or intention in one concise sentence.  
+
+**Long-Term Plan:**  
+- Briefly describe {{char}}'s overarching goals or ambitions in one concise sentence, if applicable.
+```
+
+</details>
+
+***
 
 </details>
 
