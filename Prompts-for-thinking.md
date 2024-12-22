@@ -529,11 +529,11 @@ point #6
 <details>
   <summary>With auxiliary tags</summary>
 
-```
+````
 STOP, provide a concise summary of {{char}}'s internal thoughts and plans. Do not respond after the closing tag </ITP>. Without deviations of any kind, format the response exactly as shown below:
 
 <ITP>
-
+```
 **Thoughts:**  
 - Summarize {{char}}'s immediate emotions, concerns, or key observations in concise, single-sentence bullet points.  
 
@@ -542,18 +542,19 @@ STOP, provide a concise summary of {{char}}'s internal thoughts and plans. Do no
 
 **Long-Term Plan:**  
 - Briefly describe {{char}}'s overarching goals or ambitions in one concise sentence, if applicable.
-
-</ITP>
 ```
+</ITP>
+````
 
 </details>
 
 <details>
   <summary>Without tags</summary>
 
-```
+````
 STOP, provide a concise summary of {{char}}'s internal thoughts and plans. Without deviations of any kind, format the response exactly as shown below:
 
+```
 **Thoughts:**  
 - Summarize {{char}}'s immediate emotions, concerns, or key observations in concise, single-sentence bullet points.  
 
@@ -563,6 +564,7 @@ STOP, provide a concise summary of {{char}}'s internal thoughts and plans. Witho
 **Long-Term Plan:**  
 - Briefly describe {{char}}'s overarching goals or ambitions in one concise sentence, if applicable.
 ```
+````
 
 </details>
 
