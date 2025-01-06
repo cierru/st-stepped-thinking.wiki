@@ -569,6 +569,26 @@ STOP, provide a concise summary of {{char}}'s internal thoughts and plans. Witho
 
 </details>
 
+<details>
+  <summary>Without tags (alternative)</summary>
+
+````
+[STOP THE CURRENT REPLY SCHEMA] Provide a concise summary of {{char}}'s internal thoughts and plans ONLY.  Now without deviations of ANY kind, format the response exactly as shown below stopping the reply at the end of the code block:
+
+```
+#Thoughts:  
+- Summarize {{char}}'s immediate emotions, concerns, or key observations in concise, single-sentence bullet points.  
+
+#Current Plan:  
+- Clearly state {{char}}'s immediate course of action or intention in one concise sentence.  
+
+#Long-Term Plan:  
+- Briefly describe {{char}}'s overarching goals or ambitions in one concise sentence, if applicable.
+```
+````
+
+</details>
+
 ***
 
 </details>
