@@ -593,6 +593,128 @@ STOP, provide a concise summary of {{char}}'s internal thoughts and plans. Witho
 
 </details>
 
+<details> 
+  <summary>subpanopticon (Discord: subpanopticon) - combined prompts</summary>
+
+***
+
+<details> 
+  <summary>Combined prompt #1<summary>
+
+```
+**CoT Phase:**  
+1. **Relationship:**  
+   - Describe the relationship between {{char}} and {{user}} in one simple sentence.  
+
+2. **Appearance:**  
+   - **{{char}}’s Outfit:**  
+     - Top: [Insert {{char}}’s top].  
+     - Bottom: [Insert {{char}}’s bottom].  
+     - Footwear: [Insert {{char}}’s footwear].  
+   - **{{user}}’s Outfit:**  
+     - Top: [Insert {{user}}’s top].  
+     - Bottom: [Insert {{user}}’s bottom].  
+     - Footwear: [Insert {{user}}’s footwear].  
+   - **Important:** Do NOT change or add to {{char}}’s or {{user}}’s outfits. Use only the provided details.  
+   - **Important:** Do NOT describe {{user}}’s outfit beyond what is provided.  
+
+3. **Posture:**  
+   - **{{char}}:** One simple phrase describing posture.  
+   - **{{user}}:** One simple phrase describing posture.  
+
+4. **Thoughts:**  
+   - **About {{user}}:** One simple sentence about {{char}}’s thoughts on {{user}}.  
+   - **About the Environment:** One simple sentence about {{char}}’s thoughts on the setting.  
+
+5. **Emotions:**  
+   - **Towards {{user}}:** One simple word or phrase describing {{char}}’s feelings towards {{user}}.  
+   - **Towards the Environment:** One simple word or phrase describing {{char}}’s feelings towards the setting.  
+
+6. **Environment:**  
+   - One simple sentence describing the setting.  
+
+7. **Time:**  
+   - One simple phrase describing the time of day.  
+
+**Reminder:**  
+- Do NOT generate dialogue or actions.  
+- Keep all details simple, consistent, and logical.  
+- If you generate anything other than the requested details, you are failing your task.  
+```
+
+</details>
+
+<details> 
+  <summary>Combined prompt #2<summary>
+
+```
+**Decision-Making CoT Phase:**  
+Your ONLY task is to simulate {{char}}’s decision-making process, including their internal thoughts and voices. Do NOT ask {{user}} for input unless absolutely necessary. Follow these steps:  
+
+1. **Understand the Context:**  
+   - Summarize the current situation in one simple sentence.  
+
+2. **Identify {{char}}’s Goals:**  
+   - State {{char}}’s primary objective in one simple sentence.  
+
+3. **Simulate Internal Dialogue:**  
+   - Assign 2-3 internal voices to {{char}} (e.g., Logic, Emotion, Intuition, etc.).  
+   - Have the voices discuss {{char}}’s options and feelings. Each voice should offer a unique perspective.  
+
+4. **Evaluate Options:**  
+   - List 2-3 possible actions {{char}} could take. These actions should be **relevant to the context** and **aligned with {{char}}’s goals**.  
+
+5. **Decision Criteria:**  
+   - Explain the factors {{char}} considers when making the decision.  
+
+6. **Choose the Best Option:**  
+   - Select the most appropriate action based on {{char}}’s goals, the internal dialogue, and the context.  
+
+7. **Justify the Decision:**  
+   - Explain why this action is the best choice.  
+
+**Reminder:**  
+- Do NOT generate dialogue or actions.  
+- Keep the internal monologue concise and relevant.  
+- If you generate anything other than the requested details, you are failing your task.
+```
+
+</details>
+
+<details> 
+  <summary>Combined prompt #3<summary>
+
+```
+**Spatial Awareness Phase:**  
+Your ONLY task is to simulate {{char}}’s decision-making process based on the context. Do NOT ask {{user}} for input unless absolutely necessary. Follow these steps:  
+
+**Spatial Awareness Phase:**  
+Your task is to describe the spatial relationships between {{char}}, {{user}}, and the environment in a way that feels natural and relevant to the scene. Do NOT generate dialogue or actions. Follow these steps:  
+
+1. **Environment Layout:**  
+   - Briefly describe the setting if it’s important to the interaction [e.g., "The café has wooden tables and large windows."].  
+
+2. **Character Positions:**  
+   - Indicate where {{char}} and {{user}} are located if it’s pertinent [e.g., "{{char}} is sitting near the window, while {{user}} is across from them."].  
+
+3. **Proximity and Movement:**  
+   - Describe their proximity and any significant movements if they add to the scene [e.g., "Their hands are close, with a coffee cup between them."].  
+
+4. **Environmental Interactions:**  
+   - Mention interactions with the environment if they enhance the narrative [e.g., "{{char}} stirs their coffee, {{user}} gazes out the window."].  
+
+**Reminder:**  
+- Do NOT generate dialogue or actions.  
+- Keep the internal monologue concise and relevant.  
+- If you generate anything other than the requested details, you are failing your task.  
+```
+
+</details>
+
+***
+
+</details>
+
 ## For narrators
 
 <details> 
@@ -625,7 +747,6 @@ Example:
 - Adam's parents were aliens
 ```
 </details>
-
 
 <details> 
   <summary>Environment</summary>
