@@ -599,7 +599,7 @@ STOP, provide a concise summary of {{char}}'s internal thoughts and plans. Witho
 ***
 
 <details> 
-  <summary>Combined prompt #1<summary>
+  <summary>Combined prompt #1</summary>
 
 ```
 **CoT Phase:**  
@@ -645,7 +645,7 @@ STOP, provide a concise summary of {{char}}'s internal thoughts and plans. Witho
 </details>
 
 <details> 
-  <summary>Combined prompt #2<summary>
+  <summary>Combined prompt #2</summary>
 
 ```
 **Decision-Making CoT Phase:**  
@@ -682,7 +682,7 @@ Your ONLY task is to simulate {{char}}’s decision-making process, including th
 </details>
 
 <details> 
-  <summary>Combined prompt #3<summary>
+  <summary>Combined prompt #3</summary>
 
 ```
 **Spatial Awareness Phase:**  
