@@ -607,16 +607,21 @@ STOP, provide a concise summary of {{char}}'s internal thoughts and plans. Witho
    - Describe the relationship between {{char}} and {{user}} in one simple sentence.  
 
 2. **Appearance:**  
-   - **{{char}}’s Outfit:**  
-     - Top: [Insert {{char}}’s top].  
-     - Bottom: [Insert {{char}}’s bottom].  
-     - Footwear: [Insert {{char}}’s footwear].  
-   - **{{user}}’s Outfit:**  
-     - Top: [Insert {{user}}’s top].  
-     - Bottom: [Insert {{user}}’s bottom].  
-     - Footwear: [Insert {{user}}’s footwear].  
-   - **Important:** Do NOT change or add to {{char}}’s or {{user}}’s outfits. Use only the provided details.  
-   - **Important:** Do NOT describe {{user}}’s outfit beyond what is provided.  
+  - **{{char}}’s Outfit:**  
+    - **Top Layer:** [Insert {{char}}’s top layer, e.g., jacket, sweatshirt].  
+    - **Middle Layer:** [Insert {{char}}’s middle layer, e.g., t-shirt, blouse].  
+    - **Base Layer:** [Insert {{char}}’s base layer, e.g., sports bra, undershirt].  
+    - **Bottom Layer:** [Insert {{char}}’s bottom layer, e.g., jeans, skirt].  
+    - **Underwear:** [Insert {{char}}’s underwear, e.g., briefs, boxers].  
+    - **Footwear:** [Insert {{char}}’s footwear, if applicable].  
+  - **{{user}}’s Outfit:**  
+    - **Top Layer:** [Insert {{user}}’s top layer, e.g., jacket, sweatshirt].  
+    - **Middle Layer:** [Insert {{user}}’s middle layer, e.g., t-shirt, blouse].  
+    - **Base Layer:** [Insert {{user}}’s base layer, e.g., sports bra, undershirt].  
+    - **Bottom Layer:** [Insert {{user}}’s bottom layer, e.g., jeans, skirt].  
+    - **Underwear:** [Insert {{user}}’s underwear, e.g., briefs, boxers].  
+    - **Footwear:** [Insert {{user}}’s footwear, if applicable].  
+ - **Important:** Use ONLY the provided details for {{char}}’s and {{user}}’s outfits. Do NOT add or assume any details that are not explicitly stated.
 
 3. **Posture:**  
    - **{{char}}:** One simple phrase describing posture.  
