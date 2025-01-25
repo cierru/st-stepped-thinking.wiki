@@ -22,11 +22,10 @@
 9. "Mind-reading" for particular prompts.
 10. An option to extend default prompts instead of overriding them for individual character settings.
 11. An option to prevent input from being blocked.
-12. Use a different model for thoughts generation.
-13. Divide character settings not only by names but also by character versions.
-14. Localization in Russian (and unlock the possibility to localize in different languages).
-15. An option to trigger thought generation after a regular message is sent.
-16. Test popups on Android with Horde (they may stop appearing after a short while).
+12. Divide character settings not only by names but also by character versions.
+13. Localization in Russian (and unlock the possibility to localize in different languages).
+14. An option to trigger thought generation after a regular message is sent.
+15. Test popups on Android with Horde (they may stop appearing after a short while).
 
 ## Done
 
