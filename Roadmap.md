@@ -1,0 +1,40 @@
+# Main Milestones
+
+- [x] MVP
+- [x] Character-specific settings
+- [x] Embedded Thoughts & Thoughts Regeneration
+- [ ] "On-Click" Thoughts Generation Mode
+- [ ] Presets for Thinking Prompts
+- [ ] Different API for Thoughts Generation
+
+# Feature Requests
+
+## Pending
+
+1. The ability to switch between thought generation prompts on the fly.
+2. The option to move prompts up or down in the list.
+3. Configurable number of thoughts included in a prompt per character.
+4. Consider server-side thought generation.
+5. Consider rendering the overall generation result in a single thoughts block.
+6. Consider injecting thoughts into regular messages.
+7. Restrict the maximum response length for each prompt.
+8. Exclude the assistant from the thinking process.
+9. "Mind-reading" for particular prompts.
+10. An option to extend default prompts instead of overriding them for individual character settings.
+11. An option to prevent input from being blocked.
+12. Use a different model for thoughts generation.
+13. Divide character settings not only by names but also by character versions.
+14. Localization in Russian (and unlock the possibility to localize in different languages).
+15. Test popups on Android with Horde (they may stop appearing after a short while).
+
+## Done
+
+1. ~~An option to exclude the Author Note from thought generation.~~
+2. ~~An option to delay generation requests.~~
+3. ~~Restrict the length of thoughts.~~
+4. ~~The ability to "pause" prompts, i.e., deactivate them temporarily.~~
+5. ~~The ability to reset the string 'Regexp' if a user changes or accidentally deletes it.~~
+6. ~~Personal settings for specified characters.~~
+7. ~~The ability to call the extension with chat commands.~~
+8. ~~Add a command to delete hidden thoughts.~~
+9. ~~Add an argument with the thinking prompt ID to the command.~~
