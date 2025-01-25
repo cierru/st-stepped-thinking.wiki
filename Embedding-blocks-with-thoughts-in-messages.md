@@ -1,5 +1,7 @@
 # Description
 
+**Notice:** This guide applies only to the "Separated Thoughts" mode
+
 Have you ever wanted thoughts to appear as part of a message instead of a separate one? If so, this article is for you!
 
 ![image](https://github.com/user-attachments/assets/c0aa64d2-5a37-41f3-9a88-3dd459029958)
