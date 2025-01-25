@@ -25,7 +25,8 @@
 12. Divide character settings not only by names but also by character versions.
 13. Localization in Russian (and unlock the possibility to localize in different languages).
 14. An option to trigger thought generation after a regular message is sent.
-15. Test popups on Android with Horde (they may stop appearing after a short while).
+15. Exposing prompt IDs in the settings menu.
+16. Test popups on Android with Horde (they may stop appearing after a short while).
 
 ## Done
 
