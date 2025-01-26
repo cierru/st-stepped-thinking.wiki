@@ -9,6 +9,8 @@
 
 # Feature Requests
 
+The number doesn't influence the order in which the features will be worked on.
+
 ## Pending
 
 1. The ability to switch between thought generation prompts on the fly.
