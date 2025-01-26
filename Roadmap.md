@@ -12,20 +12,20 @@
 ## Pending
 
 1. The ability to switch between thought generation prompts on the fly.
-2. The option to move prompts up or down in the list.
+2. [**Planned for 3.1**] The option to move prompts up or down in the list.
 3. Configurable number of thoughts included in a prompt per character.
 4. Consider server-side thought generation.
 5. Consider rendering the overall generation result in a single thoughts block.
 6. Consider injecting thoughts into regular messages.
 7. Restrict the maximum response length for each prompt.
-8. Exclude the assistant from the thinking process.
+8. [**Planned for 3.1**] Exclude the assistant from the thinking process.
 9. "Mind-reading" for particular prompts.
 10. An option to extend default prompts instead of overriding them for individual character settings.
 11. An option to prevent input from being blocked.
 12. Divide character settings not only by names but also by character versions.
 13. Localization in Russian (and unlock the possibility to localize in different languages).
 14. An option to trigger thought generation after a regular message is sent.
-15. Exposing prompt IDs in the settings menu.
+15. [**Planned for 3.1**] Exposing prompt IDs in the settings menu.
 16. Test popups on Android with Horde (they may stop appearing after a short while).
 
 ## Done
