@@ -5,7 +5,7 @@
 - [x] Embedded Thoughts & Thoughts Regeneration
 - [ ] "On-Click" Thoughts Generation Mode
 - [ ] Presets for Thinking Prompts
-- [ ] Different API for Thoughts Generation
+- [ ] Different API for Thought Generation
 
 # Feature Requests
 
@@ -29,7 +29,8 @@ The number doesn't influence the order in which the features will be worked on.
 14. An option to trigger thought generation after a regular message is sent.
 15. [**Planned for 3.1**] Exposing prompt IDs in the settings menu.
 16. An option to not exclude the currently generating block from the number of recent thoughts included in the prompt.
-17. Test popups on Android with Horde (they may stop appearing after a short while).
+17. Different sampler settings for thought generation (at least temperature).
+18. Test popups on Android with Horde (they may stop appearing after a short while).
 
 ## Done
 
