@@ -26,7 +26,8 @@
 13. Localization in Russian (and unlock the possibility to localize in different languages).
 14. An option to trigger thought generation after a regular message is sent.
 15. [**Planned for 3.1**] Exposing prompt IDs in the settings menu.
-16. Test popups on Android with Horde (they may stop appearing after a short while).
+16. An option to not exclude the currently generating block from the number of recent thoughts included in the prompt.
+17. Test popups on Android with Horde (they may stop appearing after a short while).
 
 ## Done
 
