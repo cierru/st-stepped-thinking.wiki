@@ -707,9 +707,9 @@ Your task is to describe the spatial relationships between {{char}}, {{user}}, a
 <details> 
   <summary>Garpagan (Discord: garpagan)</summary>
 
-These prompts were tested with Deepseek (with reasoning) and Nevoria R1.
-
 ***
+
+These prompts were tested with Deepseek (with reasoning) and Nevoria R1.
 
 <details> 
   <summary>Thinking</summary>
