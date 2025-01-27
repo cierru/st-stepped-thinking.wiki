@@ -30,7 +30,9 @@ The number doesn't influence the order in which the features will be worked on.
 15. [**Planned for 3.1**] Exposing prompt IDs in the settings menu.
 16. An option to not exclude the currently generating block from the number of recent thoughts included in the prompt.
 17. Different sampler settings for thought generation (at least temperature).
-18. Test popups on Android with Horde (they may stop appearing after a short while).
+18. An option to regenerate thoughts until they are no longer empty.
+19. Test popups on Android with Horde (they may stop appearing after a short while).
+20. Consider including only a specified number of messages in the prompt for thought generation.
 
 ## Done
 
