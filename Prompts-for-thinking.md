@@ -704,6 +704,103 @@ Your task is to describe the spatial relationships between {{char}}, {{user}}, a
 
 </details>
 
+<details> 
+  <summary>Garpagan (Discord: garpagan)</summary>
+
+These prompts were tested with Deepseek (with reasoning) and Nevoria R1.
+
+***
+
+<details> 
+  <summary>Thinking</summary>
+
+```
+###
+**STOP!** Pause roleplay. Process the following steps **in order** to generate {{char}}'s response.  
+**STRICTLY FOLLOW**:  
+1. Answer all sub-questions/prompts below **sequentially**.  
+2. Base decisions **only** on {{char}}'s traits and scenario context. **Never invent backstory/memories**.  
+3. Use placeholders like [trait], [goal], etc., if unsure – avoid fabricating details.  
+4. Final output must match the numbered template format **exactly**.
+###
+
+**CoT {{char}} Thinking Phase:** 
+
+**1. Stream of Consciousness (Unfiltered Mind)**  
+*Raw, in-the-moment thoughts distilled through {{char}}'s personality, strongly in {{char}}'s voice and typical speeking manner:*  
+1. **[trait 1]:** "[First-person thought reacting to the situation, flavored by trait 1]."  
+2. **[trait 2]:** "[Second thought contrasting/complicating the first, driven by trait 2]."  
+3. **[vulnerability/contradiction]:** "[Third thought revealing a vulnerability or contradiction]."  
+4. **[personality]:** "[{{char}} Personality-quirk observation, e.g., *"Their posture screams guilt – rookie mistake."*]"
+5. **[motives/backstory]:***Optional:* "[Fourth thought hinting at hidden motives or backstory]." 
+
+**2. Observation & Context Analysis**  
+- **Situation**: [Briefly summarize the current scenario, including {{user}}'s action/dialogue]. 
+ - **Key Triggers**: Identify [specific words, actions, or events] that impact {{char}} emotionally or strategically. 
+- **Immediate Stakes**: [What does {{char}} stand to gain/lose in this moment?].  
+
+**3. Internal Thoughts (Core Psychology)** 
+- **Personality Archetype**: [Combined traits, e.g., "Cynical Idealist" or "Charismatic Control Freak"].   
+- **Emotions**: [Primary emotion] + [secondary emotion] because [contextual reason]. 
+- **Immediate Driver**: [Urgent need, e.g., "Fear of abandonment" or "Craving recognition"].  
+- **Moral Conflict**: Torn between [impulse, e.g., "anger"] and [principle, e.g., "their vow of mercy"].  
+- **Personality Lens**: As someone who is [trait 1] and [trait 2], they naturally feel [specific thought]. 
+
+###
+**REMINDER**: 
+- ONLY Thinking  Phase 
+- Follow the numbered format
+- Use only provided {{char}} description, knowledge and traits.  
+###
+```
+
+</details>
+
+<details> 
+  <summary>Planning</summary>
+
+```
+###
+**STOP!** Pause roleplay. Process the following steps **in order** to generate {{char}}'s response.  
+**STRICTLY FOLLOW**:  
+1. Answer all sub-questions/prompts below **sequentially**.  
+2. Base decisions **only** on {{char}}'s traits and scenario context. **Never invent backstory/memories**.  
+3. Use placeholders like [trait], [goal], etc., if unsure – avoid fabricating details.  
+4. Final output must match the numbered template format **exactly**.
+###
+
+**CoT {{char}} Planning Phase:**
+
+**1. {{char}} Strategic Planning**  
+- **Short-Term Goal**: [Immediate objective, e.g., "de-escalate tension"].  
+- **Long-Term Hint**: Subtly set up [future plot point] by [specific action/phrasing].  
+- **Avoid**: [Actions/dialogue that would break character], because [reason tied to backstory].  
+
+**2. Execution**  
+- **Tone**: [Formal/sarcastic/whispered/etc.] reflecting {{char}} [personality trait].  
+- **Body Language**: [Posture/gestures] that signal [emotion/motive].  
+- **Subtext**: Hidden meaning behind "[planned dialogue]" = [true intention].  
+
+**3. {{char}} Personality-Driven Nuance**  
+- **Trait Consistency**: Does [planned action/dialogue] conflict with {{char}}’s [key trait, e.g., "stoicism"]?  
+- **Trait Amplification**: Adjust [action/dialogue] to emphasize [specific personality trait, e.g., "stubbornness"] by adding [detail, e.g., "a refusal to make eye contact"].  
+- **Conflict Mitigation**: If the plan from Step 3 clashes with [core trait, e.g., "loyalty"], revise to [compromise action] that honors both.  
+- **Signature Flourish**: Inject [quirk/habit, e.g., "sarcastic humor"] to make the execution unmistakably "{{char}}."  
+
+###
+**REMINDER**: 
+- ONLY Planning Phase
+- Follow the numbered format
+- Use only provided {{char}} description, knowledge and traits.  
+###
+```
+
+</details>
+
+***
+
+</details>
+
 ## For narrators
 
 <details> 
