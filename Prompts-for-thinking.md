@@ -709,7 +709,7 @@ Your task is to describe the spatial relationships between {{char}}, {{user}}, a
 
 ***
 
-These prompts were tested with Nevoria R1.
+These prompts were tested with Nevoria R1 (without the `<think>` feature).
 
 <details> 
   <summary>Thinking</summary>
