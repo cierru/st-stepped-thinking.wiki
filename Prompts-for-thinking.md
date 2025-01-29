@@ -709,7 +709,7 @@ Your task is to describe the spatial relationships between {{char}}, {{user}}, a
 
 ***
 
-These prompts were tested with Deepseek (with reasoning) and Nevoria R1.
+These prompts were tested with Nevoria R1.
 
 <details> 
   <summary>Thinking</summary>
