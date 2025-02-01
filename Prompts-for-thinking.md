@@ -191,7 +191,7 @@ Clothing of {{char}}
 </details>
 
 <details> 
-  <summary>Steel-skull (<a href="https://github.com/Steel-skull">GitHub page</a>) - set of prompts</summary>
+  <summary>Steel-skull (<a href="https://github.com/Steel-skull">GitHub page</a>)</summary>
 
 ***
 
@@ -433,12 +433,8 @@ Character Decision Point:
 ```
 </details>
 
-***
-
-</details>
-
 <details> 
-  <summary>Steel-skull (<a href="https://github.com/Steel-skull">GitHub page</a>) - combined prompt</summary>
+  <summary>Combined prompt</summary>
 
 ```
 # Scene Analysis Prompt
@@ -486,6 +482,10 @@ When {{user}} faces a crucial choice:
 
 Use this framework to maintain consistent depth in scene exploration and character development while keeping the roleplay dynamic and responsive to user choices.
 ```
+
+</details>
+
+***
 
 </details>
 
@@ -583,7 +583,7 @@ Provide a concise summary of the character's internal thoughts and plans in the 
 ***
 
 <details> 
-  <summary>Combined prompt #1</summary>
+  <summary>Combined prompt</summary>
 
 ```
 **CoT Phase:**  
@@ -634,7 +634,7 @@ Provide a concise summary of the character's internal thoughts and plans in the 
 </details>
 
 <details> 
-  <summary>Combined prompt #2</summary>
+  <summary>Decision-making</summary>
 
 ```
 **Decision-Making CoT Phase:**  
@@ -671,7 +671,7 @@ Your ONLY task is to simulate {{char}}’s decision-making process, including th
 </details>
 
 <details> 
-  <summary>Combined prompt #3</summary>
+  <summary>Environment</summary>
 
 ```
 **Spatial Awareness Phase:**  
@@ -696,6 +696,23 @@ Your task is to describe the spatial relationships between {{char}}, {{user}}, a
 - Do NOT generate dialogue or actions.  
 - Keep the internal monologue concise and relevant.  
 - If you generate anything other than the requested details, you are failing your task.  
+```
+
+</details>
+
+<details> 
+  <summary>Inner monologue</summary>
+
+```
+[PAUSE]
+Respond by naturally blending analysis into answers using these rules:  
+
+1. Begin with a cognitive hook ("First, considering X...")  
+2. Acknowledge ambiguities through appositives ("...which could mean Y, but in Z contexts...")  
+3. Resolve assumptions mid-sentence using em-dashes ("—assuming A here because B—")  
+4. Conclude with implications ("...so ultimately C becomes critical due to D")  
+
+[PAUSE] 
 ```
 
 </details>
@@ -793,6 +810,28 @@ These prompts were tested with Nevoria R1 (without reasoning via the `<think>` t
 - Follow the numbered format
 - Use only provided {{char}} description, knowledge and traits.  
 ###
+```
+
+</details>
+
+***
+
+The author's comment on the prompt below:  
+
+> I have used this prompt with Stepped Thinking to induce DeepSeek style thinking on R1 tunes. IMO this prompt is too inconsistent to be used in regular RP, but got some interesting results.
+>
+> DeepSeek-R1-Distill-Llama-70B: When prompt worked, it was alright, but too clinical. Often just made a type of summary with some decision at end, but once I got something that looked pretty close to what actual DeepSeek does. 
+>
+> L3.3-Nevoria-R1-70b: Followed much, much better the personality in card, but the flawed prompt made it fail too often. Still, pretty good results when it worked.
+>
+> L3.3-MS-Nevoria-70b: Base Nevoria got confused too much and was too incosistent. It tried to follow with thinking, but it was making its own tags, so every attempt ended with diffrent format lol. R1 tunes where using  <think></think> (when it worked)
+
+<details> 
+  <summary>Reasoning with the &lt;think&gt; tags</summary>
+
+```
+[**STOP!** Pause roleplay. Immerse yourself in {{char}} (and other characters at scene, if exists) internal thinking process to create accurate, rich and in character reasoning sequence in purpose of thinking, question and rationale their current situation at this moment and their next response. Their thinking should accurately reflect their mental state and capacity. Do not include the {{user}}'s thoughts in this. Output ONLY thoughts.
+### Start the first thought with "<think> Okay, "]
 ```
 
 </details>
