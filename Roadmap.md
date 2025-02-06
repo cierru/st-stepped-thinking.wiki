@@ -17,7 +17,7 @@ The number doesn't influence the order in which the features will be worked on.
 
 ### Planned for the next update
 
-1. The option to move prompts up or down in the list.
+1. An option to move prompts up or down in the list.
 2. Exclude the assistant from the thinking process.
 3. Exposing prompt IDs in the settings menu.
 
