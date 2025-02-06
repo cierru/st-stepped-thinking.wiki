@@ -13,28 +13,38 @@ The number doesn't influence the order in which the features will be worked on.
 
 ## Pending
 
-1. The ability to switch between thought generation prompts on the fly.
-2. [**Planned for 3.1**] The option to move prompts up or down in the list.
+**Notice:** The numbers do not indicate priority.
+
+### Planned for the next update
+
+1. The option to move prompts up or down in the list.
+2. Exclude the assistant from the thinking process.
+3. Exposing prompt IDs in the settings menu.
+
+### Planned for recent updates
+
+1. An option to prevent input from being blocked.
+2. Trigger thought generation by clicking the "Regenerate" menu item.
+3. An option to not exclude the currently generating block from the number of recent thoughts included in the prompt.
+4. An option to regenerate thoughts until they are no longer empty.
+
+### Backlog
+
+1. An option to extend default prompts instead of overriding them for individual character settings.
+2. Consider injecting thoughts into regular messages.
 3. Configurable number of thoughts included in a prompt per character.
-4. Consider server-side thought generation.
-5. Consider rendering the overall generation result in a single thoughts block.
-6. Consider injecting thoughts into regular messages.
-7. Restrict the maximum response length for each prompt.
-8. [**Planned for 3.1**] Exclude the assistant from the thinking process.
-9. "Mind-reading" for particular prompts.
-10. An option to extend default prompts instead of overriding them for individual character settings.
-11. An option to prevent input from being blocked.
-12. Divide character settings not only by names but also by character versions.
-13. Localization in Russian (and unlock the possibility to localize in different languages).
-14. An option to trigger thought generation after a regular message is sent.
-15. [**Planned for 3.1**] Exposing prompt IDs in the settings menu.
-16. An option to not exclude the currently generating block from the number of recent thoughts included in the prompt.
-17. Different sampler settings for thought generation (at least temperature).
-18. An option to regenerate thoughts until they are no longer empty.
-19. Consider enabling streaming for thought generation.
-20. Test popups on Android with Horde (they may stop appearing after a short while).
-21. Trigger thought generation by clicking the "Regenerate" menu item.
-22. Consider including only a specified number of messages in the prompt for thought generation.
+4. The ability to switch between thought generation prompts on the fly.
+5. Consider server-side thought generation.
+6. "Mind-reading" for particular prompts.
+7. Consider including only a specified number of messages in the prompt for thought generation.
+8. Test popups on Android with Horde (they may stop appearing after a short while).
+9. Restrict the maximum response length for each prompt.
+10. Consider rendering the overall generation result in a single thoughts block.
+11. Divide character settings not only by names but also by character versions.
+12. Localization in Russian (and unlock the possibility to localize in different languages).
+13. An option to trigger thought generation after a regular message is sent.
+14. Different sampler settings for thought generation (at least temperature).
+15. Consider enabling streaming for thought generation.
 
 ## Done
 
