@@ -45,6 +45,7 @@ The number doesn't influence the order in which the features will be worked on.
 13. An option to trigger thought generation after a regular message is sent.
 14. Different sampler settings for thought generation (at least temperature).
 15. Consider enabling streaming for thought generation.
+16. Assigning a role to each thinking prompt.
 
 ## Done
 
