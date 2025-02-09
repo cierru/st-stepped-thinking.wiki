@@ -9,11 +9,9 @@
 
 # Feature Requests
 
-The number doesn't influence the order in which the features will be worked on.
+**Notice:** The numbers do not indicate priority.
 
 ## Pending
-
-**Notice:** The numbers do not indicate priority.
 
 ### Planned for the next update
 
@@ -25,6 +23,7 @@ The number doesn't influence the order in which the features will be worked on.
 ### Planned for recent updates
 
 1. "On-Click" Thoughts Generation Mode.
+2. Different API for Thought Generation.
 
 ### Backlog
 
