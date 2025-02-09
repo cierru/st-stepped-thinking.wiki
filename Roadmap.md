@@ -46,6 +46,7 @@ The number doesn't influence the order in which the features will be worked on.
 14. Different sampler settings for thought generation (at least temperature).
 15. Consider enabling streaming for thought generation.
 16. Assigning a role to each thinking prompt.
+17. An option to regenerate all thoughts at once when swiping.
 
 ## Done
 
