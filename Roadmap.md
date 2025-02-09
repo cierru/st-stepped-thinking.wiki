@@ -17,16 +17,14 @@ The number doesn't influence the order in which the features will be worked on.
 
 ### Planned for the next update
 
-1. The ability to move prompts up or down in the list.
-2. Exclude the assistant from the thinking process.
-3. Exposing prompt IDs in the settings menu.
-
-### Planned for recent updates
-
 1. An option to prevent input from being blocked.
 2. Trigger thought generation by clicking the "Regenerate" menu item.
 3. An option to not exclude the currently generating block from the number of recent thoughts included in the prompt.
 4. An option to regenerate thoughts until they are no longer empty.
+
+### Planned for recent updates
+
+1. "On-Click" Thoughts Generation Mode.
 
 ### Backlog
 
@@ -59,3 +57,6 @@ The number doesn't influence the order in which the features will be worked on.
 7. ~~The ability to call the extension with chat commands.~~
 8. ~~Add a command to delete hidden thoughts.~~
 9. ~~Add an argument with the thinking prompt ID to the command.~~
+10. ~~The ability to move prompts up or down in the list.~~
+11. ~~Exclude the assistant from the thinking process.~~
+12. ~~Exposing prompt IDs in the settings menu.~~
