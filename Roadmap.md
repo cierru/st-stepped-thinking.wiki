@@ -4,8 +4,8 @@
 - [x] Character-specific settings
 - [x] Embedded Thoughts & Thoughts Regeneration
 - [ ] "On-Click" Thoughts Generation Mode
-- [ ] Presets for Thinking Prompts
 - [ ] Different API for Thought Generation
+- [ ] Presets for Thinking Prompts
 
 # Feature Requests
 
