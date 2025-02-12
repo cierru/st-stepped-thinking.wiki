@@ -30,7 +30,7 @@
 1. An option to extend default prompts instead of overriding them for individual character settings.
 2. Consider injecting thoughts into regular messages.
 3. Configurable number of thoughts included in a prompt per character.
-4. The ability to switch between thought generation prompts on the fly.
+4. The ability to switch between thinking prompts on the fly.
 5. Consider server-side thought generation.
 6. "Mind-reading" for particular prompts.
 7. Consider including only a specified number of messages in the prompt for thought generation.
