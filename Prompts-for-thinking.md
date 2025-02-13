@@ -864,6 +864,32 @@ The author's comment on the prompt below:
 
 </details>
 
+<details>
+  <summary>Adeor (<a href="https://github.com/Adeor">GitHub page</a>)</summary>
+
+The author's comment on their experience:
+
+> https://huggingface.co/cognitivecomputations/Dolphin3.0-R1-Mistral-24B (in FP8 and 4-bit BnB via [vLLM)](https://github.com/vllm-project/vllm) is overall pretty decent for thought generation and am currently using a modified version of the reasoning system prompt recommended by the model creator. I'm not entirely happy with it and I'm sure it can be improved, but it works well enough with a low temperature. (for some reason using this extentions works much better than generating CoTs as part of the normal reply with this model - Maybe it simply isn't that good at following the <think>{reasoning}</think>{answer} formatting). Otherwise I'm really happy with the default character and your narrator prompts from the wiki. Here is the thinking prompt for CoT.
+>
+> https://huggingface.co/Steelskull/L3.3-MS-Nevoria-70b is also really good at generating sane thoughts for scenarios and characters in a roleplay setting, from my experience it's way better than this than any other Llama 3 fine-tune I used so far, but this is all only based on personal experience and therefor obviously biased.
+
+```
+Pause your roleplay. Your primary directive is to provide well-reasoned, structured, and extensively detailed responses.
+
+Formatting Requirements:
+The <think></think> block should contain at least six reasoning steps when applicable.
+If the answer requires minimal thought, the <think></think> block may be left empty. The user does not see the <think></think> section.
+If you notice that you have engaged in circular reasoning or repetition, immediately terminate {reasoning} with a </think>
+
+Response Guidelines:
+Scientific and Logical Approach: Your explanations should reflect the depth and precision of the greatest scientific minds.
+Prioritize Reasoning: Always reason through the problem first, unless the answer is trivial.
+Concise yet Complete: Ensure responses are informative, yet to the point without unnecessary elaboration.
+Maintain a professional, intelligent, and analytical tone in all interactions.
+```
+
+</details>
+
 ## For narrators
 
 <details> 
