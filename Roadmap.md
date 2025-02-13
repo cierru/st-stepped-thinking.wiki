@@ -44,6 +44,7 @@
 15. Consider enabling streaming for thought generation.
 16. Assigning a role to each thinking prompt.
 17. An option to regenerate all thoughts at once when swiping.
+18. A slash command to generate an empty thought block.
 
 ## Done
 
