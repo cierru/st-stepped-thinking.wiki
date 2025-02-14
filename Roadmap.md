@@ -24,6 +24,7 @@
 
 1. "On-Click" Thoughts Generation Mode.
 2. Different API for Thought Generation.
+3. Divide character settings not only by names but also by character versions (or any other unique identifier).
 
 ### Backlog
 
@@ -37,14 +38,13 @@
 8. Test popups on Android with Horde (they may stop appearing after a short while).
 9. Restrict the maximum response length for each prompt.
 10. Consider rendering the overall generation result in a single thoughts block.
-11. Divide character settings not only by names but also by character versions (or any other unique identifier).
-12. Localization in Russian (and unlock the possibility to localize in different languages).
-13. An option to trigger thought generation after a regular message is sent.
-14. Different sampler settings for thought generation (at least temperature).
-15. Consider enabling streaming for thought generation.
-16. Assigning a role to each thinking prompt.
-17. An option to regenerate all thoughts at once when swiping.
-18. A slash command to generate an empty thought block.
+11. Localization in Russian (and unlock the possibility to localize in different languages).
+12. An option to trigger thought generation after a regular message is sent.
+13. Different sampler settings for thought generation (at least temperature).
+14. Consider enabling streaming for thought generation.
+15. Assigning a role to each thinking prompt.
+16. An option to regenerate all thoughts at once when swiping.
+17. A slash command to generate an empty thought block.
 
 ## Done
 
