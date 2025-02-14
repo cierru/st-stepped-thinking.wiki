@@ -37,7 +37,7 @@
 8. Test popups on Android with Horde (they may stop appearing after a short while).
 9. Restrict the maximum response length for each prompt.
 10. Consider rendering the overall generation result in a single thoughts block.
-11. Divide character settings not only by names but also by character versions.
+11. Divide character settings not only by names but also by character versions (or any other unique identifier).
 12. Localization in Russian (and unlock the possibility to localize in different languages).
 13. An option to trigger thought generation after a regular message is sent.
 14. Different sampler settings for thought generation (at least temperature).
