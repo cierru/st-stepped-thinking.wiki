@@ -15,16 +15,17 @@
 
 ### Planned for the next update
 
-1. An option to prevent input from being blocked.
-2. Trigger thought generation by clicking the "Regenerate" menu item.
-3. An option to not exclude the currently generating block from the number of recent thoughts included in the prompt.
-4. An option to regenerate thoughts until they are no longer empty.
+1. An option to not exclude the currently generating block from the number of recent thoughts included in the prompt.
+2. An option to regenerate thoughts until they are no longer empty.
+3. Divide character settings not only by names but also by character versions (or any other unique identifier).
+4. Make character settings deactivation logic more transparent.
 
 ### Planned for recent updates
 
-1. "On-Click" Thoughts Generation Mode.
-2. Different API for Thought Generation.
-3. Divide character settings not only by names but also by character versions (or any other unique identifier).
+1. Trigger thought generation by clicking the "Regenerate" menu item.
+2. An option to prevent input from being blocked.
+3. "On-Click" Thoughts Generation Mode.
+4. Different API for Thought Generation.
 
 ### Backlog
 
