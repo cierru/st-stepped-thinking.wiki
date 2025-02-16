@@ -46,6 +46,7 @@
 15. Assigning a role to each thinking prompt.
 16. An option to regenerate all thoughts at once when swiping.
 17. A slash command to generate an empty thought block.
+18. A button to restore default settings.
 
 ## Done
 
