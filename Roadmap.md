@@ -18,7 +18,6 @@
 1. An option to not exclude the currently generating block from the number of recent thoughts included in the prompt.
 2. An option to regenerate thoughts until they are no longer empty.
 3. Divide character settings not only by names but also by character versions (or any other unique identifier).
-4. Make character settings deactivation logic more transparent.
 
 ### Planned for recent updates
 
