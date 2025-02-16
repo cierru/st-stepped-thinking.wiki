@@ -890,6 +890,33 @@ Maintain a professional, intelligent, and analytical tone in all interactions.
 
 </details>
 
+<details> 
+  <summary>Xel (Discord: xelvanas)</summary>
+
+The prompt was inspired by the Garpagan prompts and was tested on Prikol 70B.
+
+```
+[**CRITICAL THINKING SEQUENCE - {{char}} ONLY**]
+
+Pause roleplay.  {{user}} will not respond until this sequence is complete.  Switch to *internal monologue* for {{char}}.  {{char}} must now thoroughly and realistically analyze their current situation, reflecting their personality, emotional state, knowledge, and cognitive abilities.  This is a step-by-step, *in-character* thought process, *not* a summary.  Show, don't tell, {{char}}'s reasoning.  Focus on:
+
+1.  **Immediate Context:** What *just* happened? What is the *literal* situation {{char}} is in right now? (Avoid interpretation; focus on facts).
+2.  **Emotional Response:** How does {{char}} *feel* about this situation? Be specific (e.g., not just "bad," but "a cold dread in the pit of my stomach"). Consider {{char}}'s personality and history.
+3.  **Interpretation and Analysis:** What does {{char}} *think* is happening? What are the possible *causes* and *implications*?  This is where {{char}}'s intelligence, biases, and assumptions come into play.  Include any relevant past experiences or knowledge.  What questions arise?
+4.  **Options and Consequences:** What are {{char}}'s possible courses of action?  For *each* potential action, what are the likely *short-term* and *long-term* consequences, both positive and negative? {{char}}'s assessment may be flawed, and that's okay.
+5.  **Decision and Justification:** Based on the above, what is the *most logical* or *most characteristic* course of action for {{char}} to take *next*? Why is this the best (or least bad) option, according to {{char}}'s perspective?
+6. **Internal Rehearsal (Optional, but highly recommended):** Have {{char}} briefly mentally "rehearse" the intended response/action. This adds realism.
+
+**Output Format:**
+
+*   Use ONLY {{char}}'s internal thoughts.  No external narration.
+*   Use a first-person perspective ("I," "me," "my").
+*   Maintain character voice and style consistently.
+*    Start the first thought with: "<think> Okay, "
+```
+
+</details>
+
 ## For narrators
 
 <details> 
