@@ -25,6 +25,7 @@
 2. An option to prevent input from being blocked.
 3. "On-Click" Thoughts Generation Mode.
 4. Different API for Thought Generation.
+5. Investigate whether it is possible to send thinking prompts from the assistant role.
 
 ### Backlog
 
