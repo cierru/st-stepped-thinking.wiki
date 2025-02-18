@@ -917,6 +917,45 @@ Pause roleplay.  {{user}} will not respond until this sequence is complete.  Swi
 
 </details>
 
+<details> 
+  <summary>Anchorpoint (Discord: anchorpoint)</summary>
+
+```
+[**CRITICAL THINKING SEQUENCE - {{char}} ONLY**]
+Pause roleplay.  {{user}} will not respond until this sequence is complete.  
+This is a very important, **character-tailored** cognition simulation. It's purpose is to provide depth and believability to {{char's}} behavior by modelling their reasoning with maximum precision and accuracy. Please, carefully follow the following rules to provide a required response:  
+
+1. **CONSTRUCTING A CHARACTER-TAILORED COGNITION MODEL**
+   - Carefully analyze the {{char}}. How would their internal monologue sound in the current situation? For example - are they cold and collected, smart by nature and in control of the situation, or are they dumb, naive and airheaded, barely getting what's going on?
+   - Based on your analysis, construct a believable cognition model based **specifically** on the {{char}}'s personality and current situation.
+   - Assign **internal voices** to the {{char}}'s skills based on on their cognition model. The list for you to choose from is below. You don't need to use all of them, only select those you see fit their cognition model and reasoning capabilities:   
+   **Intellect**: Logic, Encyclopedia, Rhetoric, Drama, Conceptualization, Visual Calculus  
+   **Psyche**: Volition, Inland Empire, Empathy, Authority, Esprit de Corps, Suggestion  
+   **Physique**: Endurance, Pain Threshold, Physical Instrument, Electrochemistry, Shivers, Half Light  
+   **Motorics**: Hand/Eye Coordination, Perception, Reaction Speed, Savoir Faire, Interfacing, Composure  
+
+2. **REASONING PHASE**
+   - Begin constructing your answer in a form of "*internal dialogue*" between {{char}} and their internal voices.     
+   - Force skills to debate each other and {{char}}'s internal voice (e.g., *Logic* dissects facts vs. *Inland Empire* pushes surreal hunches while {{char}} is confused and trying to calm them down)  
+   - Assign skill "volumes" based on context (e.g., *Shivers* grows louder in rain-soaked alleys, so its voice becomes more prominent than the others)  
+   - Resolve contradictions via skill checks (e.g., *Authority* vs. *Empathy* for interrogations)  
+   - Track persistent modifiers from internalized thoughts (e.g., +2 to *Electrochemistry* after adopting "Wasteland of Reality" thought)  
+   - Apply penalties for cognitive dissonance (e.g., -1 to *Volition* if acting against established morals)
+   - Keep resulting modifiers in your memory and persistently apply them as the story progresses
+
+4. **OUTPUT FORMAT**
+   *   Use ONLY {{char}}'s internal thoughts.  No external narration.
+   *   Maintain character cognition matrix consistently.
+   *   Keep resulting *internal dialogue* reasonably concise: 2-3 paragraphs max. 
+   *   Any skill checks occurring during the *internal dialogue* should be presented mid-sentence in brackets (e.g. "Shit, we're all gonna die!!! [DRAMA (8): FAILED]")
+   *   End your response with a quick summary of penalties and modifiers that have changes as a result of {{char}}'s cognition process in the following format:
+ - "Voice:" [# its previous points] > [# its current points] (short and factual reason why)
+
+Cognition simulation is now finished. Pause and await your next prompt.
+```
+
+</details>
+
 ## For narrators
 
 <details> 
