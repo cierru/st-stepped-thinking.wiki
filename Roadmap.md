@@ -49,6 +49,7 @@
 18. A button to restore default settings.
 19. Hidden intermediate steps in thought generation.
 20. Adjusting the position of the Stepped Thinking prompt among prompts from other extensions.
+21. Postponing regular generation for the `/stepthink-trigger` command.
 
 ## Done
 
