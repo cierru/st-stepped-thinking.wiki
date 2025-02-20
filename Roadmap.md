@@ -47,6 +47,8 @@
 16. An option to regenerate all thoughts at once when swiping.
 17. A slash command to generate an empty thought block.
 18. A button to restore default settings.
+19. Hidden intermediate steps in thought generation.
+20. Adjusting the position of the Stepped Thinking prompt among prompts from other extensions.
 
 ## Done
 
