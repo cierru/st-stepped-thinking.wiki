@@ -19,7 +19,7 @@
 2. An option to regenerate thoughts until they are no longer empty.
 3. Divide character settings not only by names but also by character versions (or any other unique identifier).
 
-### Planned for recent updates
+### Planned for upcoming updates
 
 1. Trigger thought generation by clicking the "Regenerate" menu item.
 2. An option to prevent input from being blocked.
