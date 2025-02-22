@@ -50,6 +50,8 @@
 19. Hidden intermediate steps in thought generation.
 20. Adjusting the position of the Stepped Thinking prompt among prompts from other extensions.
 21. Postponing regular generation for the `/stepthink-trigger` command.
+22. Remove the `prompt_adjustment.js` workaround.  
+23. Ensure consistent behavior when moving messages up and down in the chat.
 
 ## Done
 
