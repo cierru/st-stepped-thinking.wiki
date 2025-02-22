@@ -18,6 +18,7 @@
 1. An option to not exclude the currently generating block from the number of recent thoughts included in the prompt.
 2. An option to regenerate thoughts until they are no longer empty.
 3. Divide character settings not only by names but also by character versions (or any other unique identifier).
+4. Adjusting the position of the Stepped Thinking prompt among prompts from other extensions.
 
 ### Planned for upcoming updates
 
@@ -48,10 +49,9 @@
 17. A slash command to generate an empty thought block.
 18. A button to restore default settings.
 19. Hidden intermediate steps in thought generation.
-20. Adjusting the position of the Stepped Thinking prompt among prompts from other extensions.
-21. Postponing regular generation for the `/stepthink-trigger` command.
-22. Remove the `prompt_adjustment.js` workaround.  
-23. Ensure consistent behavior when moving messages up and down in the chat.
+20. Postponing regular generation for the `/stepthink-trigger` command.
+21. Remove the `prompt_adjustment.js` workaround.  
+22. Ensure consistent behavior when moving messages up and down in the chat.
 
 ## Done
 
