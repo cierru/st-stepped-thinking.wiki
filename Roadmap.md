@@ -15,18 +15,13 @@
 
 ### Planned for the next update
 
-1. An option to not exclude the currently generating block from the number of recent thoughts included in the prompt.
-2. An option to regenerate thoughts until they are no longer empty.
-3. Divide character settings not only by names but also by character versions (or any other unique identifier).
-4. Adjusting the position of the Stepped Thinking prompt among prompts from other extensions.
+1. Different API for Thought Generation.
 
 ### Planned for upcoming updates
 
 1. Trigger thought generation by clicking the "Regenerate" menu item.
 2. An option to prevent input from being blocked.
 3. "On-Click" Thoughts Generation Mode.
-4. Different API for Thought Generation.
-5. Investigate whether it is possible to send thinking prompts from the assistant role.
 
 ### Backlog
 
@@ -52,6 +47,7 @@
 20. Postponing regular generation for the `/stepthink-trigger` command.
 21. Remove the `prompt_adjustment.js` workaround.  
 22. Ensure consistent behavior when moving messages up and down in the chat.
+23. Investigate whether it is possible to send thinking prompts from the assistant role.
 
 ## Done
 
@@ -67,3 +63,7 @@
 10. ~~The ability to move prompts up or down in the list.~~
 11. ~~Exclude the assistant from the thinking process.~~
 12. ~~Exposing prompt IDs in the settings menu.~~
+13. ~~An option to not exclude the currently generating block from the number of recent thoughts included in the prompt.~~
+14. ~~An option to regenerate thoughts until they are no longer empty.~~
+15. ~~Divide character settings not only by names but also by character versions (or any other unique identifier).~~
+16. ~~Adjusting the position of the Stepped Thinking prompt among prompts from other extensions.~~
