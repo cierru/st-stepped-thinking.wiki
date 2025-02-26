@@ -741,6 +741,21 @@ Respond by naturally blending analysis into answers using these rules:
 
 </details>
 
+<details> 
+  <summary>Decomposing and planning</summary>
+
+> It can even play along with other thinking prompts if you put it as the last one.
+
+```
+Pause your narrative. Construct a clear and cohesive chain of thought based on the following instructions:  
+
+Identify the core objective of the task, break it into sequential logical steps, analyze dependencies between components, and outline a reasoned approach to achieve the goal. Explicitly address ambiguities or gaps in the instructions before proceeding. 
+
+Pause here and await your next prompt. 
+```
+
+</details>
+
 ***
 
 </details>
