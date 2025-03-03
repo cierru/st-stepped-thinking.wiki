@@ -49,6 +49,7 @@
 22. Ensure consistent behavior when moving messages up and down in the chat.
 23. Investigate whether it is possible to send thinking prompts from the assistant role.
 24. Add an option to mark certain thinking steps as intermediate (include them only during the thought generation phase).
+25. Add a slash command to turn on/off the extension.
 
 ## Done
 
