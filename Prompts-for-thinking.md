@@ -756,6 +756,35 @@ Pause here and await your next prompt.
 
 </details>
 
+<details>
+  <summary>Thoughts and interaction</summary>
+
+```
+PAUSE. Construct a clear and cohesive chain of thought based on following instructions:
+
+1. **Character Motivation**:
+  - Identify {{char}}'s primary motivation in the current context in a brief phrase.
+
+2. **Environmental Interaction**:
+  - Describe any significant interactions {{char}} has with the environment in one phrase.
+
+3. **Perceived Intentions**:
+  - Summarize {{char}}'s perception of {{user}}'s intentions in a brief phrase.
+
+4. **Anticipated Reactions**:
+  - Describe how {{char}} anticipates {{user}} will react to their actions in a brief phrase.
+
+**Reminder:**  
+- Do NOT generate dialogue or actions.  
+- Keep the internal monologue concise and relevant.  
+- If you generate anything other than the requested details, you are failing your task.
+
+
+This is the end of thinking block. PAUSE and AWAIT your next task. Refrain from beginning the narrative just yet.
+```
+
+</details>
+
 ***
 
 </details>
