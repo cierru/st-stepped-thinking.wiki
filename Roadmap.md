@@ -22,6 +22,7 @@
 1. Trigger thought generation by clicking the "Regenerate" menu item.
 2. An option to prevent input from being blocked.
 3. "On-Click" Thoughts Generation Mode.
+4. Fix the issue with having more than 10 thinking prompts.
 
 ### Backlog
 
