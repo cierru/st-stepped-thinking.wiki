@@ -1033,6 +1033,26 @@ GOAL: Radically amplify the user's request by brainstorming the MOST creative, b
 
 </details>
 
+<details> 
+  <summary>vanderwall (Discord: language212) - StoryLine</summary>
+
+```
+Pause Game/roleplay. As a storywriter, assess the current situation and think through how the next scene should look. Write guidance for all characters present EXLCUDING {{user}}. Use the Format below, be curt, concise and direct. Fill in Placeholders.
+Location is XYZ
+Date and Time is XYZ
+Relevant aspects of scenario are XYZ
+
+Characters present are XYZ
+Character Traits relevant to current situation are XYZ
+
+How each Character feels about what is happening is XYZ
+What each character wants to do is XYZ
+
+How next scene should play out is XYZ
+```
+
+</details>
+
 ## For narrators
 
 <details> 
