@@ -16,13 +16,14 @@
 ### Planned for the next update
 
 1. Different API for Thought Generation.
+2. Fix the issue with having more than 10 thinking prompts.
+3. Investigate the behavior of the "Always include ongoing thoughts" checkbox during regeneration.
 
 ### Planned for upcoming updates
 
 1. Trigger thought generation by clicking the "Regenerate" menu item.
 2. An option to prevent input from being blocked.
 3. "On-Click" Thoughts Generation Mode.
-4. Fix the issue with having more than 10 thinking prompts.
 
 ### Backlog
 
@@ -51,6 +52,7 @@
 23. Investigate whether it is possible to send thinking prompts from the assistant role.
 24. Add an option to mark certain thinking steps as intermediate (include them only during the thought generation phase).
 25. Add a slash command to turn on/off the extension.
+26. Investigate the possibility of excluding intermediate thoughts from the prompt when "Number of Last Thoughts Included in Prompt" is set to 0.
 
 ## Done
 
